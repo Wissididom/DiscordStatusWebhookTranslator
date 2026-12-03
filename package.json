@@ -14,7 +14,7 @@
   "author": "Wissididom",
   "license": "MIT",
   "dependencies": {
-    "dotenv": "^16.4.5",
+    "dotenv": "^18.0.10",
     "express": "^4.19.2",
     "helmet": "^7.1.0"
   },
